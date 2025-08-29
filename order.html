@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Order</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body id="food-order-page-body">
+
+    <nav class="header" id="top">
+        <a href="index.html" class="logo">CoffeeCafe</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="location.html">Find our cafe here</a>
+        <a href="order.html">Make Your Order</a>
+        <a href="gallary.html">Photos</a>
+
+        <div class="socialicon">
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x"></i></a>
+            <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+    </nav>
+
+<h1>
+  <font color=white>Menu</font>
+</h1>
+
+
+<div style="text-align:center; margin-bottom:20px;">
+    <input type="text" id="search" placeholder="Search for drinks or pastries..." style="padding:8px; width:60%; border-radius:5px; border:1px solid #ccc; font-size:16px;">
+</div>
+
+<div class="container">
+
+    <div class="menu">
+
+        <h2>Cold Drinks</h2>
+
+        <div class="food" data-name="Iced Latte" data-price="210">
+            <img src="iced.jpg" alt="Iced Latte" />
+            <p>Iced Latte - Rs 210</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <div class="food" data-name="Sparkling Water" data-price="300">
+            <img src="topg.jpg" alt="Sparkling Water" />
+            <p>Sparkling Water - Rs 300</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <div class="food" data-name="Blueberry Smoothie" data-price="280">
+            <img src="smoothie.jpg" alt="Blueberry Smoothie" />
+            <p>Blueberry Smoothie - Rs 280</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <div class="food" data-name="Mint Lemonade" data-price="135">
+            <img src="mint.jpg" alt="Mint Lemonade" />
+            <p>Mint Lemonade - Rs 135</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <h2>Hot Drinks</h2>
+
+        <div class="food" data-name="Black Coffee" data-price="100">
+            <img src="black.jpg" alt="Black Coffee" />
+            <p>Black Coffee - Rs 100</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <div class="food" data-name="Tea" data-price="75">
+            <img src="tea.jpg" alt="Tea" />
+            <p>Tea - Rs 75</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <div class="food" data-name="Hot Chocolate" data-price="210">
+            <img src="hot.jpg" alt="Hot Chocolate" />
+            <p>Hot Chocolate - Rs 210</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <div class="food" data-name="Espresso" data-price="165">
+            <img src="esspresso.jpg" alt="Espresso" />
+            <p>Espresso - Rs 165</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <div class="food" data-name="Cappuccino" data-price="190">
+            <img src="cappuccino.jpg" alt="Cappuccino" />
+            <p>Cappuccino - Rs 190</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <h2>Pastries</h2>
+
+        <div class="food" data-name="Puff pastry" data-price="130">
+            <img src="puff.jpg" alt="Puff pastry" />
+            <p>Puff pastry - Rs 130</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <div class="food" data-name="Croissant" data-price="180">
+            <img src="croissant.jpg" alt="Croissant" />
+            <p>Croissant - Rs 180</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <div class="food" data-name="Danish pastry" data-price="170">
+            <img src="danish.jpg" alt="Danish Pastry" />
+            <p>Danish pastry - Rs 170</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+        <div class="food" data-name="Red Velvet pastry" data-price="200">
+            <img src="red.jpg" alt="Red Velvet pastry" />
+            <p>Red Velvet pastry - Rs 200</p>
+            <div class="qty-controls">
+                <button class="qty-btn minus">-</button>
+                <input type="number" class="qty-input" value="1" min="1">
+                <button class="qty-btn plus">+</button>
+            </div>
+            <button class="add">Add</button>
+        </div>
+
+    </div>
+
+    <div class="cart">
+        <h2>Cart</h2>
+        <ul id="cart-items"></ul>
+        <p>Total: Rs <span id="total">0</span></p>
+        <button id="order">Place Order</button>
+        <button id="clear">Clear Cart</button>
+    </div>
+    
+    <div class="voucher">
+  <input type="text" id="voucher-code" placeholder="Enter voucher code">
+  <button id="apply-voucher">Apply</button>
+  <p id="voucher-msg" style="color: green; margin-top:5px;"></p>
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

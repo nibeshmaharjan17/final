@@ -1,0 +1,72 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Reservation</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    </head>
+    <body>
+        <nav class="header" id="top" >
+            
+            <a href="index.html" class="logo">CoffeeCafe</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="location.html">Find our cafe here</a>
+            <a href="order.html">Make Your Order</a>
+            <a href="gallary.html">Photos</a>
+
+
+            <div class="socialicon">
+                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x"></i></a>
+                <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+                
+
+            </div>
+
+        </nav>
+
+<body class="reservation-page">
+
+  <section id="reservation">
+    <h2>Reserve Your Table</h2>
+    <form id="reservation-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="yours@gmail.com" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="+977 00000000" required pattern="[+0-9\s\-]{7,15}">
+
+      <label for="date">Reservation Date</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="time">Reservation Time</label>
+      <input type="time" id="time" name="time" required>
+
+      <label for="guests">Number of Guests</label>
+      <select id="guests" name="guests" required>
+        <option value="" disabled selected>Select guests</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5+">5 or more</option>
+      </select>
+
+      <label for="requests">Special Requests (Optional)</label>
+      <textarea id="requests" name="requests" rows="3" placeholder="Any special requests?"></textarea>
+
+      <button type="button" id="book-btn">Book Now</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
